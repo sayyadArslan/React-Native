@@ -1,0 +1,5 @@
+.git/
+.vscode/
+.expo/
+node_modules/
+*.log

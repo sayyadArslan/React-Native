@@ -1,0 +1,10 @@
+node_modules/
+.git/
+.expo/
+.expo-shared/
+dist/
+web-build/
+coverage/
+*.log
+.DS_Store
+Thumbs.db

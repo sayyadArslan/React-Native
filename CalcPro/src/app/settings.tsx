@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import Constants from 'expo-constants';
 import { useRouter } from 'expo-router';
 import { ReactNode } from 'react';
-import { Alert, Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { Alert, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { IconName, Segmented } from '../components/Controls';
 import { Accents, Fonts, ThemeMode } from '../constants/theme';
 import { useHistory } from '../hooks/useHistory';
@@ -45,7 +45,7 @@ export default function SettingsScreen() {
   const { settings, update, colors } = useSettings();
   const { items, clear } = useHistory();
 
-  const toggle = (key: 'haptics' | 'sound' | 'grouping' | 'saveHistory') => (
+  const toggle = (key: 'grouping' | 'saveHistory') => (
     <Switch
       value={settings[key]}
       onValueChange={(v) => update(key, v)}
@@ -97,18 +97,6 @@ export default function SettingsScreen() {
             })}
           </View>
         </View>
-      </Section>
-
-      <Section title="Feedback">
-        <Row icon="phone-portrait-outline" label="Haptic feedback" hint="Vibrate on every key press" right={toggle('haptics')} />
-        {Platform.OS === 'android' && (
-          <Row
-            icon="volume-medium-outline"
-            label="Button sound"
-            hint="Uses your phone's touch sound setting"
-            right={toggle('sound')}
-          />
-        )}
       </Section>
 
       <Section title="Numbers">

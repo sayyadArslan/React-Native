@@ -21,7 +21,7 @@ const SECTIONS = [
   },
   {
     title: 'Contact',
-    body: 'Questions about this policy: your-email@example.com',
+    body: 'Questions about this policy: arslanidrees960@gmail.com',
   },
 ];
 

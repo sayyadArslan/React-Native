@@ -6,7 +6,7 @@ dist/
 .git/
 .vscode/
 coverage/
-
+credentials.json
 *.apk
 *.aab
 *.log

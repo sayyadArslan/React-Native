@@ -1,0 +1,3 @@
+const light = { bg: '#F3F6FC', card: '#FFFFFF', text: '#0B1B3F', muted: '#64708B', border: '#DDE3F0', primary: '#0B4FD6', header: '#06215C', accent: '#FFC107', danger: '#D92D20' };
+const dark: typeof light = { bg: '#050D24', card: '#0E1B3D', text: '#F2F5FF', muted: '#9AA6C4', border: '#1F2F5C', primary: '#3B7BFF', header: '#0A1A45', accent: '#FFC107', danger: '#FF6B61' };
+export const palette = { light, dark };

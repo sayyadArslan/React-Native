@@ -9,13 +9,13 @@ import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
-import { Fonts } from '../constants/theme';
 import { LogBox } from 'react-native';
-
-LogBox.ignoreLogs(["It looks like you might be using shared value's .value"]);
+import { Fonts } from '../constants/theme';
 import { CalculatorProvider } from '../hooks/useCalculator';
 import { HistoryProvider } from '../hooks/useHistory';
 import { SettingsProvider, useSettings } from '../hooks/useSettings';
+
+LogBox.ignoreLogs(["It looks like you might be using shared value's .value"]);
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 

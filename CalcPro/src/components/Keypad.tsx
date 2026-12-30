@@ -57,7 +57,7 @@ export const SCIENTIFIC: KeyDef[][] = [
 ];
 
 function CalcButton({ def, onPress, compact }: { def: KeyDef; onPress: () => void; compact?: boolean }) {
-  const { colors, settings } = useSettings();
+  const { colors } = useSettings();
   const scheme: Record<Variant, { bg: string; fg: string }> = {
     num: { bg: colors.numKey, fg: colors.text },
     fn: { bg: colors.fnKey, fg: colors.fnKeyText },
@@ -73,7 +73,7 @@ function CalcButton({ def, onPress, compact }: { def: KeyDef; onPress: () => voi
   return (
     <Pressable
       onPress={onPress}
-      android_disableSound={!settings.sound}
+      android_disableSound
       accessibilityRole="button"
       accessibilityLabel={def.a11y ?? def.label}
       style={({ pressed }) => [
